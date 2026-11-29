@@ -1,0 +1,235 @@
+{
+ "format": 1,
+ "date": "2026-11-29",
+ "title": "Crosshatch No. 60",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 8,
+ "height": 10,
+ "cells": [
+  {
+   "r": 0,
+   "c": 6,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "n": 2
+  },
+  {
+   "r": 1,
+   "c": 6
+  },
+  {
+   "r": 2,
+   "c": 1
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 1
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 7
+  },
+  {
+   "r": 5,
+   "c": 1
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 1
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 7,
+   "c": 1
+  },
+  {
+   "r": 7,
+   "c": 2
+  },
+  {
+   "r": 7,
+   "c": 3
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 7
+  },
+  {
+   "r": 8,
+   "c": 1
+  },
+  {
+   "r": 9,
+   "c": 1
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Spoil first person's winning medal? That's a bloomer",
+    "plain": "Garden plant with bright orange or yellow flowers",
+    "enum": "(8)",
+    "cells": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Posted round ten cents as a deposit",
+    "plain": "Matter that settles at the bottom of a liquid",
+    "enum": "(8)",
+    "cells": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Stud put off one working",
+    "plain": "Uncastrated male horse",
+    "enum": "(8)",
+    "cells": [
+     0,
+     2,
+     4,
+     6,
+     13,
+     16,
+     18,
+     25
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Note found in crumbling masonry of religious house",
+    "plain": "Building where a community of monks lives",
+    "enum": "(9)",
+    "cells": [
+     1,
+     3,
+     5,
+     8,
+     15,
+     17,
+     20,
+     27,
+     28
+    ]
+   }
+  ]
+ },
+ "salt": "9755459a2f8b45b2",
+ "check": [
+  "49db7e7c04d1aad84a3e35d8a655fa01a5cdfed4815ced6d46cf0c784da509ba",
+  "3a5c522214e4018553de01619794eb0a68542fa2eb70bfc3a6ef75022970f750",
+  "52dc82cf681c3eb9589ac6e25ad56003dba2afa5e10cfd91f7b63ecc5ee8e138",
+  "871bc94861373e0a7bb80a1d62b951467c41c260b4fabada2b63d7a41264ae21",
+  "b29cfa1ab4e6d243199161d5ad0b1010f87a7bad45fe69b7e400e293a04b4d00",
+  "0421a0939703b0af59facba0fb21bfd8b523bb63284917f533ead046bff15a1d",
+  "7c51d836ecec82efd31ee6e23b00be68cecb017275a01d54e043a07d73afe90d",
+  "a1e773078bfb9d91d1fbd82c205b76037509a8f00f582d586b1db94f4a4cc740",
+  "9b03f93012010d75a031731fc6466c4f3ce9af497c9f5dbb3b567d4219adf5d8",
+  "d53984cba55704e4e58986832227d18e0fe6fb1a5c5e912f07472070e0a347de",
+  "4d3e2eaacc1031feb2594f88ef7f1052d4ed99c1958fa9e28ee72e9fee0af724",
+  "89648da43abca89b36dc4b98731670fa26b338f564db9faf610768c83ac5ad23",
+  "2ab0681b45a3b3fb5a3f4ab5a0f801fa39aa6d1ce1b05629408edbe5dbe785e3",
+  "0e6a4786de382513f16337f7b8ea2003ac5ce08089d77b41dae455e6457a3882",
+  "61a12f23d9cc6358eafc7bc028671f1c784dee3959861c2863c8ada988e3d99b",
+  "8aa60a187c133b4a7d92d8ec6b3c453874fea463068444630273dc60573a549a",
+  "ee08a58f5dc0c2515d4773c2b21b08b762e55ba139bf7e8a0df1deaff3ba838a",
+  "d8ed09cac535bd40f2b9e4f1f131f7b9d54488eb339818d08f2054ca7b4244d2",
+  "580251f9b7861b6d61cddb9e87ed10ce48d6f99c5303362acc8d1dca01a59ac0",
+  "36840f04f58aa8db0eced575c8e0448a409f3b1937a275508ea00a26c5494c3d",
+  "4d512ea6365b5e877a399e4dd0cd95bdd7108268eea714bc81ba81bf52ffee69",
+  "1b81248ff0fe6f50d65e5c6103655faa420b77b855961644a9a5a025bee50005",
+  "d9f373045b2d8844a48e74caa1baed8d5607f9f1a843b1aedb60eae036baaf28",
+  "426e93b335ebfe3b57c7215cf9194e503e59589ed28b4821b7de732229c13abb",
+  "c7f61b2b979cc1845e826625547f87b4fc24bfba74846cdda11256fbd4546ed2",
+  "89c886236f1b972bc18c9bc76093c3e66855554ad01591ef47ad3c694bda4c2d",
+  "8325b6ab568ca481c5641633679ddc109c2ce8a8ea6c73636e2d5173ffa34a7b",
+  "d9eb4b6e86fe89ebe6d0cff57fe38c8ffef528cf9ab45dd19fc66e58de7b95be",
+  "24dd44e1183b84168a814ecb1f01bd093e95bd6c3ec0a536ba027c5b109f12eb"
+ ],
+ "reveal": "3915ec160852f971950a0e8146519466b4e4db905c7dffd19d5184db21"
+}
