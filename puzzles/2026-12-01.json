@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "date": "2026-12-01",
+ "title": "Crosshatch No. 62",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 8,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 6,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 6
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "n": 2
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 1
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 7,
+   "c": 3
+  },
+  {
+   "r": 8,
+   "c": 3
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Extent of daughter taken in by puff",
+    "plain": "Distance from side to side",
+    "enum": "(7)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Inspector leaves phone book for the parsonage",
+    "plain": "Parish priest's residence",
+    "enum": "(7)",
+    "cells": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Little sleep, getting up to sample the larder",
+    "plain": "Small room for storing food",
+    "enum": "(6)",
+    "cells": [
+     0,
+     1,
+     3,
+     9,
+     12,
+     19
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Positive one's fallen into funny trance",
+    "plain": "Completely sure",
+    "enum": "(7)",
+    "cells": [
+     2,
+     6,
+     11,
+     16,
+     20,
+     21,
+     22
+    ]
+   }
+  ]
+ },
+ "salt": "9202e045d08d3a0b",
+ "check": [
+  "20277a74343a610214cf23d7b474d7b212e7c716872f37796390201881024081",
+  "517629b84a27ef1ec4ab1717c76cbfa20914b82af50a7805c2834b43336867ed",
+  "3597d311233b7801211c7c977b490207d581c5eab291e48f7c993a114d7e2ce4",
+  "36b16fdbe9539cf788c41d542d4a7ce2fc5348e70effa53f17dcfe8fe7c0c592",
+  "27a69278ac60db5e0f5bfa178671eba2693fd3bce7a96f0cdc9127c26c049d9e",
+  "43f3327789bb4335ed2dee3b05c57fe8ec0d36fc2bc4633df4a550a6f5817f13",
+  "26dafda61a5728cde32e89f30ed6acb283e693aecbaa6c909268e45eebae7555",
+  "5f835ae4a3515799cd9c50824f8f7b0572dd36fa55006a35bf412be11ccdcc5c",
+  "3767d7c60d7938dd4d396d6ee501039740d22a17ed72b8f4e3de4fa489d35e8a",
+  "ff7b79aa95db5f9d674678a0b9ffdcaa916e31d65267f81db407a9d38d24345b",
+  "2f0c112fa97a873cd69634a2107f50c89d91caf9732b04b95d9329ecba559350",
+  "dd4c8f8ea181023907621ec3c983828ccb12fae144dbeebc1e75cd45120a00c6",
+  "206840c9d68d01b5f8dae1cd9dc4995d73435ea209410609661b3f6527589902",
+  "fb1b6c45489464bdbcf8fda98119f69072f9769d843477084f1933b6fb73fa77",
+  "329e0f6001a409fac62f68c91b0b2d9f037a423b20dbeca815b58a03a5761b37",
+  "64bc6661437c3076c797776a03a008a04fb846839b29f7b1861401c525955593",
+  "b5bcf14fa66a9113003bedcb103efbe8fe9593a7f0d96cd32808e308874f7c25",
+  "b3fb7e7b1e4810457a5b28a67dbb24bf272738750bb1c6d2d9bf6c17af405cdf",
+  "2bd5630d0bd3ad4266e17d8b1adb6e732367620b73f98ca5b2a8ec7bc55b6f87",
+  "abb3a5883a1e678e31a46489d5eb4f3e2e08b53bc3e0c5e038332b3516c75f17",
+  "f4096bf2a2191fe659d52dd7f14188d8f9c3b2a577100dc91b6bba7c0d425170",
+  "2950a8b56c6101c670454736488afbca0c7f7a2e67d1f4f9c430efbdfcd56f5f",
+  "4a288794752e70bd00f6ad9d1769e7f28608f8698f5b941d37145c70d215d940"
+ ],
+ "reveal": "88c710971413a908137ab05ec1dd8cf2b36ea49d05239e"
+}
