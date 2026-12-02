@@ -1,0 +1,211 @@
+{
+ "format": 1,
+ "date": "2026-12-02",
+ "title": "Crosshatch No. 63",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 10,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 2,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 2
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "n": 2
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 1
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 7
+  },
+  {
+   "r": 5,
+   "c": 8
+  },
+  {
+   "r": 5,
+   "c": 9
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 8,
+   "c": 5
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Officer is the heart of the matter, by the sound of it",
+    "plain": "Army officer ranking just below brigadier",
+    "enum": "(7)",
+    "cells": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Little sleeper's room beside York's river",
+    "plain": "Small hibernating rodent",
+    "enum": "(8)",
+    "cells": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Wrongly slain over a duke's Jersey, perhaps",
+    "plain": "Piece of ground surrounded by the sea",
+    "enum": "(6)",
+    "cells": [
+     0,
+     1,
+     5,
+     10,
+     12,
+     14
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Course finally set for soldiers",
+    "plain": "Army unit made up of battalions",
+    "enum": "(8)",
+    "cells": [
+     2,
+     8,
+     11,
+     13,
+     17,
+     22,
+     23,
+     24
+    ]
+   }
+  ]
+ },
+ "salt": "ec58d6db300e0ec5",
+ "check": [
+  "ddea38b55936ede5108084c8f85e58ab2daf9c9e483b414d96a18d6234520d77",
+  "f58abfab50721d4bb9afad5a2dd378063c9c1e6f8dcf467da3439b162ec426c7",
+  "28b635fedf5bb4fe61f23102dc285eec9136f60f05228837c85a33224aa04dcc",
+  "864a8d9e689ab2ef1ca235e2366796a4bbb50b146166ef43bb22318476a750c6",
+  "0ce10e1fe4117d0f2aab0ee6fe2ff72a054671f756e67bfffef83929151fdfd8",
+  "0ce94d8ab95888053b094ec468e46ee36c063f4b5e8f4c5a4b8ade7c47ccbbc6",
+  "5a7d2f83133c7be49f59f543b9126f868c7b1841c7d5220405114c5defa0ad91",
+  "3b031fe2535f92c3c6095781415470db15b8b6a3a19c66392a6f946a9d6c6c0c",
+  "f3cfc945203da0a25f8caeff11d7be23710c43a423bea116b9de60f18136ea1b",
+  "eedb1092d4a76919a7fb01d01f5e6c2c30d3c452af138ef6e1d3d9b30f0d233a",
+  "1b998e90bdb687e492b9e0e2edeeda99e0295d8c6e8bff154d3f4e9359d0a68b",
+  "0752d58b1d7e06aad6e58a657f514dce79f2055c6d0bc89ca8245ddd5b70c207",
+  "e1cea75e0e3d4aabdee05930f7ae3f5d7b0c712cb8c50c97e2a1ee3dddd50c28",
+  "678dfb63dea3786ed57358c61357854b454bbfd5ffde336da0fa38b37960c0ef",
+  "f6d1b45107aa09e0ef217f50947f840bd6d655a5c3d8d330f6edc655f83e6521",
+  "4b257ec68a55575dc059a726c7bae4fe535e7fca8fa9e645f47220db7a68c4ae",
+  "0cd9795471007450e18d60562b2b873b73046fbd0f7b5c3d8187a5136a16db5a",
+  "e6dc50c2b1946e905c92ea28df709a21734980392fe2e843af73260336722f64",
+  "8e528db9402490a562f0acfdae06050cef233074e1a6f3fde688b64011c23063",
+  "ee3abf7647d7f627d2f3d7051394de186c57ec051ec17b3fa311144aed29ad11",
+  "be8525c5bfdbdb5e5ae028d09e8bd4ece5b62d0ccff3f2af3520d7c84a1e5fec",
+  "858feec7e9dfc83fef4d3ee37a8d343eb9298edf54d4e08c070b973bd66d7d31",
+  "e2b74c15a0e6dd9ed1c31ef813536407a30a22085f2cec4847af008828f61020",
+  "c56eabaa0379994754ca89e1a567ef2f4da0e78745fff8a408dc1d8dd54db6b8",
+  "4bf3298989adc85b913414729fbfe2ef4cf0ecb1c4d6813cc0f050ea4f717112"
+ ],
+ "reveal": "9496096fe5c2b374977339a195d700d8617f8340f5783f7d35"
+}
