@@ -1,0 +1,217 @@
+{
+ "format": 1,
+ "date": "2026-12-03",
+ "title": "Crosshatch No. 64",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 8,
+ "height": 10,
+ "cells": [
+  {
+   "r": 0,
+   "c": 2,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 2
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "n": 2
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 2,
+   "c": 7
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 6,
+   "c": 1
+  },
+  {
+   "r": 6,
+   "c": 2
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 8,
+   "c": 5
+  },
+  {
+   "r": 9,
+   "c": 5
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Big shot's mum turned agent",
+    "plain": "Rich and influential business tycoon",
+    "enum": "(7)",
+    "cells": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Wine holding top marks is a sign of things to come",
+    "plain": "Omen of something momentous about to happen",
+    "enum": "(7)",
+    "cells": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Beat first of the eggs into froth",
+    "plain": "Material made from tanned animal hide",
+    "enum": "(7)",
+    "cells": [
+     0,
+     1,
+     4,
+     10,
+     12,
+     14,
+     18
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Expert's up to make money on sport",
+    "plain": "Racket game played with a shuttlecock over a high net",
+    "enum": "(9)",
+    "cells": [
+     2,
+     7,
+     11,
+     13,
+     15,
+     21,
+     23,
+     24,
+     25
+    ]
+   }
+  ]
+ },
+ "salt": "4ab6b1ee61415cb2",
+ "check": [
+  "fe823c5363de412cc1bd09e793bf7ec344b7ed6fc48a5650e3a8080999c574ab",
+  "5cda078a6045f59e6d4e9ad85a1c4a41668d7a60800a2417a8ed9c0a257b2e1c",
+  "d0b471c46a465a94eaa8d1d77613b4f0d6006695c0335843f53b6a68293ccb3a",
+  "437de3b0cab1419486839a96542452d4a56c98ba6fb7ce1ed742c2b9b5ca9725",
+  "d021309d92cd9762b07ca2e187c40dddfb43ee3a5d4bed90f27eff523c6729bc",
+  "da024536a2924a0236a63d950490241d3b46470b4c5c3d6e578e612049569121",
+  "d8d08cba835c3ead034bce8efdde1e494a2d020b1bee51d0f7a3ed7299add8d6",
+  "d8ec7958c85881409bc8cce5e52c33ab70a9d6e36725016a263f8939a6f8d6e4",
+  "74dc5a4cf51b66316cc7f0aa00f10cff6116ae13e9b42d9f5e9a5251c9df2484",
+  "44de3af5784c8b0b653a19faf8c5818319f9f26f007a0952b9eefc4071495b40",
+  "1ca6136ce6013fe89134e0cd2c8205603de10e50dfcade4b74084fc08de8b8ea",
+  "18dc0da4fe8bc8d8aa5cc69dfce2c9a3428e89c4d6ee9b87e2eccbadacea1735",
+  "21784220a81623a043a20fea99a45314b1d1388ae99782a67837d1b478904227",
+  "ade176975d4320c4baf42db2171fadaf966b3d15640bf52122d882882abca535",
+  "32e8056ccc29666e2fd5cc969817db04110b9440200d3d5b93a1e1d1049c3b7e",
+  "cbb0f6506025d06a276d37d1125433ac56e9b3f2b74965b9c7c783e73a7b376f",
+  "d61d593b3ef37c607f9bbf9721ed8ed78dded3f227eedb7725b0288d6005c071",
+  "7c211c31f688b6d0d41c9b864e0b15ba89b7bb49ff01c0e1c714de7dfde782f5",
+  "316149842ba7d28b06cc76eee6b1a5683395b418b5f0ec7b4e565504acbc50af",
+  "14bf378019b463f578d0c53867d80ab80a6710dd5352e764b4feda42d2a20139",
+  "2dfe3ea2bdbc044cb056df3fbeba99161fe1306dcb5478f0c2b1ab67c41214a7",
+  "1b8e41a139031fd9280e3f1452849ed26256bd1e3e0079230362c086dbfb4b16",
+  "ffb43cb6c879ee7e637740984f9933fd8fa0d2c9adff89b8e5a81faae53caba8",
+  "6a71f68e165cf1a2a887fea9fd7e7c908d10f8ed21724dc62e16b2759bb5cb4d",
+  "90632d535df761489d7d4015a728768e9a4c5d359954cd665de6292c1ed2827a",
+  "970b4841fa390699eda538e60b653f4d669f2e45db5ff7818d5bb20831930a70"
+ ],
+ "reveal": "b91fbee5687da44a0e0178433b9f7e220cde80deb505caf60b5d"
+}
