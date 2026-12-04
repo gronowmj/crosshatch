@@ -1,0 +1,211 @@
+{
+ "format": 1,
+ "date": "2026-12-04",
+ "title": "Crosshatch No. 65",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 3,
+   "n": 1
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "n": 2
+  },
+  {
+   "r": 1,
+   "c": 3
+  },
+  {
+   "r": 1,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 3,
+   "c": 8
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 6,
+   "c": 1
+  },
+  {
+   "r": 6,
+   "c": 2
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 8,
+   "c": 5
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Quietly rearranging trays of choux, perhaps",
+    "plain": "Dough of flour, fat and water used for pies and tarts",
+    "enum": "(6)",
+    "cells": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Smear made by learner caught in polisher",
+    "plain": "False spoken statement damaging someone's good name",
+    "enum": "(7)",
+    "cells": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Send up light with nothing on",
+    "plain": "Ridicule in a satirical piece of writing",
+    "enum": "(7)",
+    "cells": [
+     0,
+     2,
+     4,
+     6,
+     12,
+     14,
+     19
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Gift holds papers for the chair",
+    "plain": "Elected head of a republic",
+    "enum": "(9)",
+    "cells": [
+     1,
+     3,
+     5,
+     8,
+     13,
+     15,
+     21,
+     23,
+     24
+    ]
+   }
+  ]
+ },
+ "salt": "7ef6cce03ffdea20",
+ "check": [
+  "d47c8738d6fd681533532fde32d5b6329663301d5323c0b6d69de27abe4de532",
+  "6323431cd9aac6e620dc7c572f09c25b6c2ff9de587ab6e0061176e276e6f801",
+  "54002ef3799c9949f760d1b7633998d5f6c60e1c0642e41c7eb1dd2c657d3a96",
+  "50ac0c68d52dd11d8b723cc4a68d525bf53a4c78f6ced2caddf1df5210212087",
+  "814afb8cd708171841202957784840644d8b7f53e0ef658bb278a4839a7e8c03",
+  "a85e8d4621af6b7155ad66679a259488a83ccd734adf7d6936bf9cf07b8c2155",
+  "35f9fa8bccc11733ad099ebf568f739b54e7cea82fbe13db0772e7d9884c39ba",
+  "98ce35298bd53bcc2de487d72adc8ca51854362fa54adfd4baabf86e6b9cac4c",
+  "de9ce6fa7a098ef389a6328bae5a66c1fecd1397491bd6c316f122bd41bbea39",
+  "ba7f264859530a94577933d993786a20dac4421f6527e743b6828b8a5a1ad6db",
+  "05a9881bf7c264d0b2e3e20c7cf1c64b31f6962d346607256aa8dbb51d0c945f",
+  "58b378a2beba27528873cfb390f184a9b4998d3f1a699ab40920f29458a50ab8",
+  "8edc15defacfb606f9106b1b526e1a13293bf3ae7a3b3b7775eba0cdf8925b07",
+  "ed84de6a307568bbb57259fbc0ab7136736bcc83aaf64e69ee7306e34dc69e45",
+  "72a152c40f943dfec5e5609e96defb9ff4e2d5a72d96e86fa30a517005f77a5a",
+  "fbae504bfb8426839e2067498ce03bc297a4e43412d7d93c4051639e60722ea7",
+  "179dfa39122880ee7a0827bf2c609874906295a8dde86cee86eadeabd68f2851",
+  "460ea1f68eead591c42244dbca4f293d52e19f742ac7d0a1693ab236ee20f94d",
+  "1ce13d279d128f25589c817455ee041b78f6f04a50ec6ef89c8534e20c5cf28f",
+  "ad98e4ea63119e4d2fbd351feea26a1366176ee01d13744b37f4fed1a8febdb5",
+  "ea5b573edec27f0e781386d21a6eade4a85135eaee3c8df9f51497c201373388",
+  "274497dddfe5fdafc99c72a442c2e89ca3639234d7882d992b102a5a7fdb6663",
+  "90a459f6c9941c71fce0d3cb7d54055dc2b5cf5e4e1bd946f7e8ef23bcc45be2",
+  "ed6ec29761a59762fea700591d25fa2bdfb99116dc0d22b8dad9e80184d54ace",
+  "8f1d1b4b13fc3f2a92122ed8b3928047ab90a1c3fe5da627fd0e4f237861de81"
+ ],
+ "reveal": "9a4f37ba791ac70127ad0decf5683f4b25f9ea662045470519"
+}
