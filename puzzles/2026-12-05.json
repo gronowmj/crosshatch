@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "date": "2026-12-05",
+ "title": "Crosshatch No. 66",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 7,
+ "cells": [
+  {
+   "r": 0,
+   "c": 2,
+   "n": 1
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "n": 2
+  },
+  {
+   "r": 1,
+   "c": 2
+  },
+  {
+   "r": 1,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 3,
+   "c": 8
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 1
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 4
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Envoy short of time gets qualification",
+    "plain": "Certificate awarded on completing a course of study",
+    "enum": "(7)",
+    "cells": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Dispenser's note kept in trunk",
+    "plain": "Person qualified to make up and sell medicines",
+    "enum": "(7)",
+    "cells": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Take umbrage at a wedding, reportedly",
+    "plain": "Horse's headgear holding the bit and reins",
+    "enum": "(6)",
+    "cells": [
+     0,
+     2,
+     4,
+     6,
+     13,
+     17
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Lose heart as prides break up around one",
+    "plain": "Give up all hope",
+    "enum": "(7)",
+    "cells": [
+     1,
+     3,
+     5,
+     8,
+     14,
+     19,
+     22
+    ]
+   }
+  ]
+ },
+ "salt": "be2e776c4170d4d4",
+ "check": [
+  "2b089116a8237e2aa6d6d9974ffcfdabde854caaffc3f01469cbf60e0491feb4",
+  "9ce8e9120ba445bd1ddfa132c9506cdad7e3694b33479555ba4ccb2ad1976aa0",
+  "a1aa69e46ebf64981b0e1568e436dd2741f72509481b140fbe99dd26e04cbeff",
+  "b16cf0a79787c39cd6d1babf4bf8da37703859338689b3dc655f904d72ac6ee2",
+  "a924f484471994e069909ba21d61c0198271691aaa99d988bc3ac8af376f5cf2",
+  "a413435fd5ff8fd956d0a0014fe15d8a345db6462e2d4af3b6fd57b35a5d9b99",
+  "5535157bf027467b2564ce5594f807315da8d355bd086bbb8d9d6764f00a7662",
+  "1f56c8991a6956769962807424b8aa98055ee59384b17bcc49851ce7f1cb9eda",
+  "3023a65bafd42d7332a3ab6ac2ac19d29a3b5739ea3b111a5dc261e490978df3",
+  "89f07376659c959d1112ca512c465dd155e4f69196473d9b8c5b032b1bbf18ec",
+  "ba31c3a1eb5fabee2e4c3d23ee51317f90d74b848e2b79617ce370a125d51489",
+  "4e56119559d222d7ea83d173602fcf2dc50c790dd7e942001a648b5270f86ced",
+  "8cd9501643f35570455558aace6f390a5d6f9efac11c6d851494b80d26518b1e",
+  "e7705da1e8a2d376502ab60e80747954acac9611d02cf9642cc833e0c21dbb64",
+  "9a30d0374f2398c863a4fe5e306d4a70d41d46c8f59fb835b78d8a03978c23de",
+  "81c9c82870bfa6431563bebd5a119bea5ff4d20296047a4c536939ae14a17cb5",
+  "aea7be8f9b1e1dd8dce0ef592d204089ea7740dcb75c161925fbee4c17392148",
+  "5027bcdd83713d1f8f2f88d385929a2364da08827e8acc911ecd847ffbd8be01",
+  "0138803bcdf457476403711fe6af7807560f3b91cd2d552e777810fc18c329f3",
+  "8c86b09543dd772ecd1a4610679431176c05f59a8ae3adbb2123c854cb286994",
+  "40a7b3e6dbf1336c642f9f3a6cb495b1565ebb389258df745f84a14a743bc689",
+  "fba2890663566ad4a8eb4805b58e0e52ee568ed23ddd13a4ef9c90c647dc7009",
+  "df94a1b0f5e209ba31138be0e0b91311d4a467ad69246bbc78890f13487bf598"
+ ],
+ "reveal": "6bd6239289d9cb73901e5ca7ccd5645f1ebe74882bd0ac"
+}
