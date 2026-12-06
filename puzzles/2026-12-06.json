@@ -1,0 +1,211 @@
+{
+ "format": 1,
+ "date": "2026-12-06",
+ "title": "Crosshatch No. 67",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 6,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "n": 2
+  },
+  {
+   "r": 1,
+   "c": 6
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 1
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "n": 4
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 7
+  },
+  {
+   "r": 4,
+   "c": 8
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 8,
+   "c": 6
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Cheek returned by stern Mayflower passenger",
+    "plain": "Person who journeys to a holy place",
+    "enum": "(7)",
+    "cells": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Force fire-breather to swallow ring",
+    "plain": "Coerce someone into doing something",
+    "enum": "(7)",
+    "cells": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Gold stashed in chest of drawers for naval officer",
+    "plain": "High-ranking naval officer",
+    "enum": "(9)",
+    "cells": [
+     0,
+     2,
+     9,
+     11,
+     16,
+     20,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Floral tribute as wife's heart breaks",
+    "plain": "Ring of flowers or leaves",
+    "enum": "(6)",
+    "cells": [
+     1,
+     7,
+     10,
+     14,
+     19,
+     21
+    ]
+   }
+  ]
+ },
+ "salt": "730be62c789ef0cb",
+ "check": [
+  "997eecd473c94d2d4178b0826d34fc6a3627ecab662acd4f9766175003e441e5",
+  "277c4a59a282cce52a225d075d10dba8409688819c0457f260b2a71aec11e321",
+  "1bc609b627cb00e9c0f5c842fde27ad90b05cca6d6458c92df98bbe55331a303",
+  "2a5ebc042fc2138f4b6b64f8bbe8dcb7bc6441230f2b0cde9e9a447eab8581fb",
+  "c12b4fa884d9e16404798ce03b89e09b9662a7ce25d25266f2517a56cb1c6991",
+  "7acb54f5b1bd30613acae5c1abc92403d3c0c88b2610205ba927af60a4e5ad38",
+  "a74de927017406262e22e01fa4e0a2f4f8164b5cfb787a41c940eb124cb713f7",
+  "8618a4e7dd230b3ffca44a7c05cb5a347ce5737d64e3f50a4d6b2d70477cc6e0",
+  "a6e942d88f03ecf0315b47c16fae70db805362e1c109bdd81de2a8ad4b990f39",
+  "5aedd324f5a1e05d7942340e8b28d251d6f052fad57143fc692bc35991819405",
+  "f33139eb550224fdc3122139e32d32510e1893ba2bd39ac720204da0754653b0",
+  "f178a137167ee3d4fd3d2a923eed1eecf65751371e0475e0a55321350ecfdd3c",
+  "715b3f6e8ef3a9ee9b4b044859ce1c48fc93bfe96dc0449a7432c0cea407523a",
+  "8138fc257d30779ac7f69ce575cfe50f4152ea00ab56425efefcf8001354a7ac",
+  "b013aac08169e18b3387213800b37e75d6ff81511e22cd72f48ad2cda7f97bfc",
+  "a2814cff495725f281c285e1013cd568d2536e9369c5bbec3d13475817ef4257",
+  "7552c18a3ded513f412255e06c4443d999aad3f9790b823167910a89188bbf29",
+  "9ab28ab10e10511334da40b6875a0d19b01f1e29cf09e8827c055ebbc08aa87f",
+  "41ac27ccf5e975c02e91217fbaa0fde8a17ff6c04827ae7f1cce0bfab2be3385",
+  "0467b0e9e678435669003543b3a648fafa9043e54762112530336d5571910079",
+  "b2e99ce39ffbd644472f4291bfc3563ec863db661bc4f5d8eb18973f5f5eb5c3",
+  "c908fdcd43d53d4a4aa1b3c48474fec1fe323748916b74ddbaf1908e2205560c",
+  "5c7b68453494b1a4501954152cc7672b1c8cb0bb93b29b70d40bec5dfc177396",
+  "761e14bc61c72ab2e6cd02101226220ea9cdeddd30ba44e5dc8f795e5a8d79c3",
+  "ceaf37ec18caaaf05a0d46b17659875e89947223e8d585454330b685fe6d616c"
+ ],
+ "reveal": "e30d7effa940a818e51acc8577e90c67605cb409504b26747f"
+}
