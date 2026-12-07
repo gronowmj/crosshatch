@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "date": "2026-12-07",
+ "title": "Crosshatch No. 68",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 7,
+ "height": 10,
+ "cells": [
+  {
+   "r": 0,
+   "c": 5,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "n": 2
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "n": 3
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 1
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 7,
+   "c": 1
+  },
+  {
+   "r": 7,
+   "c": 2
+  },
+  {
+   "r": 7,
+   "c": 3
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 8,
+   "c": 1
+  },
+  {
+   "r": 9,
+   "c": 1
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Repeat average hill on the way back",
+    "plain": "Repeat mechanically, without understanding",
+    "enum": "(6)",
+    "cells": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Wander by blackberry bush, heading off",
+    "plain": "Walk for pleasure in the countryside",
+    "enum": "(6)",
+    "cells": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Cure tainted cocktail with love in it",
+    "plain": "Remedy that counteracts a poison",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     2,
+     4,
+     6,
+     11,
+     14,
+     20
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Singer's bribe managed nothing",
+    "plain": "Highest female singing voice",
+    "enum": "(7)",
+    "cells": [
+     3,
+     5,
+     7,
+     13,
+     16,
+     21,
+     22
+    ]
+   }
+  ]
+ },
+ "salt": "c177ea4b8d4d3078",
+ "check": [
+  "d6364ee441387a7256b5c56636043b9d94d07b86ea7e8caa85bbac61c38fb890",
+  "a1d4b29e8b965c2a3e55ce4445739057710e59ad5b15fff19fc814a4b43b4ebb",
+  "9920c06b5cc5966edb15ba5aaa6d6bcf8c96d9704edf052c2271c11516a375d6",
+  "249f2477ec30acb2ed91eda5902d56f98f3f721cede51b335da64727ab770681",
+  "a715aca3bd188607e916676afc236aba439e584d2f355b6d8f7a767c822d8ee6",
+  "67d6299cd74355be4ea5197346ef40f3cf2ae6a532755abb3de1cfbd7306ef7e",
+  "9a69e03748f24b1a31be71af646d75e6810f60405876260af5596fddaef46bbc",
+  "7cb26cb2b65033ccc5610b150dca7831538282e0be5ced6b19f53eb2a933ca0e",
+  "86383d733cda3fe8bd8ba82effa77df22447c9e13391381a90c42bc3dbd929a6",
+  "9930f7e7f5268287c726d40ae05aeca2d19e9ff3d931800999a78878867d484f",
+  "ffc2854a20653fcc6c466a083f575f2f9a887db9fba19c425740d19029f93f8c",
+  "ecde5f74eccefa54c6279d8dfcb6920407e3a89519831ad1c72f1b25cd3fb862",
+  "de7541c3da0507da45a6d00acba2dff2258076dfb79e05828bd5f74840f00ea6",
+  "a716c75ef82bd593b0aa5ec18024450745e4e09f71e3a537728a639f43745d1a",
+  "650fd5510ab6fb0ee00adb4bcc3637cba96b9529ef69d49932526a687f7119f9",
+  "7f19b70d7874f4dbb3b35a0e4e63d73dcac42eacb2a002a176eb8a43c12ada20",
+  "cbefc6d01a45b11831e684ae33a3a191596f2fc76afe33927509b0efe8326921",
+  "13dcec408d0974ea8e64e1aa7a57c55f95f770c15f20f91801d084b8b11d63f9",
+  "b5d8f32dae031fd24eeffbfce14acb6805da16ed80b35a19db02a32af5e33aeb",
+  "b9cfc91780721e09dceb611b26883a12ffbb21f5391e2231d4aa79a022121e77",
+  "a40b6136af568965a4e2aab63381409eb19bfcf5035f3a85babb6f0c8e7d7805",
+  "baf4998a10d0caa690e49a5ca208dd166cb8cf104711f20200cd5b94f5d7c040",
+  "8a072257d2662d3f2573f8040683289a5681f54504ee8b727da4639ea7d1748d"
+ ],
+ "reveal": "085267a57ce4a35fb2c458e19e51463ed0e90f1b1ff254"
+}
