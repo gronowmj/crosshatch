@@ -1,0 +1,211 @@
+{
+ "format": 1,
+ "date": "2026-12-08",
+ "title": "Crosshatch No. 69",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 6,
+ "height": 12,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 0
+  },
+  {
+   "r": 2,
+   "c": 0
+  },
+  {
+   "r": 3,
+   "c": 0
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "n": 2
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 0
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 6,
+   "c": 1
+  },
+  {
+   "r": 6,
+   "c": 2
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 0
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 8,
+   "c": 4
+  },
+  {
+   "r": 9,
+   "c": 4
+  },
+  {
+   "r": 10,
+   "c": 4
+  },
+  {
+   "r": 11,
+   "c": 4
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Virtuous pursuit is time-consuming",
+    "plain": "Pure, modest and celibate",
+    "enum": "(6)",
+    "cells": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Seer's wicker boat about to be removed",
+    "plain": "Source of wise counsel, as at Delphi",
+    "enum": "(6)",
+    "cells": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "One calling the shots gets gold after credit rolls",
+    "plain": "Person in charge of making a film",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     11,
+     13,
+     19
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Draw with old friend",
+    "plain": "Deadlock; a drawn chess position",
+    "enum": "(9)",
+    "cells": [
+     4,
+     9,
+     12,
+     17,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ]
+ },
+ "salt": "aac42871200f1619",
+ "check": [
+  "9889194d17034003a78a8afbed18b4a1cdb751d30fb6f0caae1ea9a0248d077a",
+  "52e6997fc1394732268691986a9e9055343f40ae39deaa3611d6f51a45d9e618",
+  "2fe3888f73a30acd6fa025bcc0e6d6904c997da518886ab74705f455e4dc44ae",
+  "7372ff2a0b4164a887f40e5e58e001c34ee3b7fc7fa26c8aaa466df55738f93a",
+  "1636d44e3a4355698bb5de8909ee286354863e675f36e03452873da0dce02289",
+  "ed3a18d05235b736c4d87be26a2152f6e8975608defb0d0f068cc361d6a7cf03",
+  "eaf7ddfe1c2c44166527946ae5bde1920c322a661ad7c83ca1c26b88b94281fe",
+  "9f54bfbaf0b91cfd7d3cda004a3bf3fb10148ad70558910fd43d0a18861bed4d",
+  "500dd1cda21d4428e1edf957837525e8f6602dbdd7ef1c0593c81fd610077c6c",
+  "519b49f4480d66f4763a8bc031648eef8f32a050f8b86dc53b24a070e389c26e",
+  "37d2705fae08a19a739a74680931151d91b193532306135edb72e820d80b3c5f",
+  "84532eabf33a000a5ee5f99d626d37a18b811f7a95ebdd90c51ca350f66ab95e",
+  "3b548a6fa77ea83aecf613156b75eed9920eae4615f7fe744d4018e219addbba",
+  "88cbe37589840ac1675bb9508eb52d88285a890e02aa6d4a54581fb2b7821f9a",
+  "675b2411aada3b0ffbffee26df2ba57be02cc7cb5e74b00c93d92c60070d4fb4",
+  "20c5c691185688fb57ada409f43b9cad097296b2612fcd417969865a17249ea6",
+  "32694a955f425fcc86658b38b76de8fc871bc2f6ec6ca327395dc9d7bdfec69d",
+  "aca29cc389cdbb11e5311beb41506054f1cd670eec3902e7d23ab1c31fbfc3d4",
+  "639fc0d8042c7a8b84e51799c165f72a516d42b2f9ae69a80fffffef3142dbcb",
+  "b0ee70202b83a8c6b270e0925cf53e9ab22368b8dd716a77cc3f911d99522ab3",
+  "8881a385408eea912d32eaa56efc449743abe8604bed8eb1761293df15e34204",
+  "7e78a2ae09b37d3b96cd11e20e0cc4e75beb6b1531f335a27b657f4e6e5c8ea5",
+  "39054c19ecc417b76158c1a873506c52c6540c9bbac140dfe4fdda1ac9b53f45",
+  "77615712dec223461d0b6a3f6138ddf88df2436526d1879b0ae57a2184f36bab",
+  "3fb4d517ea37456a4e662c1e864b8be790d4f8b5c086eee37de5d288a5eebe3a"
+ ],
+ "reveal": "d2680697e78c0658e5863396f2598da5ce5eb362e439dec20e"
+}
