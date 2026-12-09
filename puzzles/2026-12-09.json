@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "date": "2026-12-09",
+ "title": "Crosshatch No. 70",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 8,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 6,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 6
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "n": 2
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 2,
+   "n": 4
+  },
+  {
+   "r": 7,
+   "c": 3
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 7
+  },
+  {
+   "r": 8,
+   "c": 3
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Expert flower demonstration",
+    "plain": "Public show of objection",
+    "enum": "(7)",
+    "cells": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Heart of the matter? Sanders, for one, by the sound of it",
+    "plain": "Edible inner part of a nut; core",
+    "enum": "(6)",
+    "cells": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Custom deal involving right to freeze",
+    "plain": "Habitual way of doing things; a doctor's business",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     2,
+     4,
+     11,
+     13,
+     15,
+     20
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Toys strewn around on the first floor, perhaps",
+    "plain": "Level of a building",
+    "enum": "(6)",
+    "cells": [
+     3,
+     8,
+     12,
+     14,
+     17,
+     22
+    ]
+   }
+  ]
+ },
+ "salt": "3407eb7285e304fd",
+ "check": [
+  "4aae42a397f19237b7ed981c695bac3fa84beb700e64057165b8057804c4f4af",
+  "68702016ef680dc00c974d97293cad367434e2323bab236f61dfc61987f724e3",
+  "137ecc35c78cfee734678decc34e58332debe1f0215d9b0152b96e068ef6a7c2",
+  "ccd795b86f1dc68253ee2ad313712e11d338c31e6d0b206807ac9b9cd51c34a7",
+  "4bd1bffc2c22e083b7602dfba4112c8fe560d31eb3ceab41d819751832828efa",
+  "81851799c04f691a56eca78f7c285aeff801808683de8f64b24974edf59536af",
+  "e2848f9cd3277248b04c7c46e2f1e34875bfd9ec453743b875e9d4f53ec93891",
+  "d4c5fa24f7f30c6379678fb2c10a0f64f4f7300e0bc7cbec821ab784cd29051d",
+  "88d84a239e5b480a9bf601d1685dfd129bce3574e170d66c4ff55a1976af895f",
+  "4fe68e0daf6ad10fcd8e25b13d66fa0b1b14a6973bd49792bfadee603be87f61",
+  "6c56cadd133031afcb66a3a48b0ef0350ec77057be352c806e550e6922845c92",
+  "72dc8e44ba524d93e56cf4fd8cb6d85b621c7071b7c9112d6358511c0f0c9993",
+  "dcb0e17f6f1192988360f06141bf4bbacc27a847fa3ca8a36b151141ea613720",
+  "5d61f75775826bb8cd5d600726341b033703270207c25914dc62d748018ab29d",
+  "f75f548b241fbce6c0f1bf4ed52488dca02d9b6013e3350c2547766da757d671",
+  "aaef79950ef88ba360908a35f1641ba4ec83631bc1bbca1ee1883a2a52979b9e",
+  "da99d30b560f6f1e2def8f9939fcd15f724ac1df1006fbc80cda5cbe309381c7",
+  "ef92833027d76d25bb1d6ddf06aa8d8f38b39fe6e7a03e24913b540142206b27",
+  "6fce654d6d3070fa3f65bccc5b9989359f2fc3583ddcb16fb70300697060a849",
+  "67e96f0b8148fb45521d4922151e70f747c737da7f8450b79028cfb454738f93",
+  "bb89ae010634c4869d00ac55ae4950600549a9417734f8e51338e6194002900a",
+  "f66822776f64b3af8353a22cce8fc45bf2a3497809515c7ecb840c9fdb4aa018",
+  "d1e6ecc67905f9072a4e94da095f32b2c3a01208c34e5ed4f833addebec47f64"
+ ],
+ "reveal": "58656ae45ce8ceefd669451841541af8118bebea1cbff5"
+}
