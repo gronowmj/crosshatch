@@ -1,0 +1,205 @@
+{
+ "format": 1,
+ "date": "2026-12-10",
+ "title": "Crosshatch No. 71",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 7,
+ "height": 11,
+ "cells": [
+  {
+   "r": 0,
+   "c": 2,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 2
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "n": 2
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 8,
+   "c": 4
+  },
+  {
+   "r": 9,
+   "c": 4
+  },
+  {
+   "r": 10,
+   "c": 4
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "The Archers, for example, broadcast barley, perhaps",
+    "plain": "Grain crop such as wheat or oats",
+    "enum": "(6)",
+    "cells": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Inquest official, missing nothing, finds angle",
+    "plain": "Place where two walls or streets meet",
+    "enum": "(6)",
+    "cells": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Speculation he's embraced by Conservative",
+    "plain": "Hypothesis; abstract reasoning",
+    "enum": "(6)",
+    "cells": [
+     0,
+     1,
+     4,
+     9,
+     13,
+     17
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Gym lesson, awkwardly strained, is hardly inspired",
+    "plain": "Person travelling on foot",
+    "enum": "(10)",
+    "cells": [
+     2,
+     6,
+     10,
+     15,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   }
+  ]
+ },
+ "salt": "8ac8f9153f19ac01",
+ "check": [
+  "416b950101c39adc4628cec92e8690938863ce77505db2225e0eca765d53d5e4",
+  "0b88a7bf2f528b94bdae851a76aad96432fd09d416745302570d9aa5a855f7fa",
+  "c5dbe8a4efdd5af98830c83921c151a7659069f03f6536d5428546a0e32c7ec8",
+  "e574088951268ad3e72187ce704dce2b8346128ecb795cb10ad629654ba79993",
+  "898b7e1c35f833807f56e08540a597b667d2ee5a269e8839097d04c6e63e1075",
+  "b4baf39c2d1e1042adf5ed3abc553319f3ed6ca7012b125aa54664a24597b6ae",
+  "a2c76468794365766e085dd865becdc0b693a3edd4b060f12f693b084432ce17",
+  "3c9ecd73a77c6aa4f995f39762c7d1825d7e2d8151adfc899ac9f974dc252a48",
+  "b050ac5254ece3953b3c62cf3827af1b5a52ddef1fcfc0ab3fdb84fcd35060e3",
+  "3975bb177c0abc201ac1965f1e8713eeb4e550fb3947c959fe963125827901da",
+  "1c31548c1711d9a90a461a880d9e2e1405503147cece92c13535975fcd929ee2",
+  "8ce2950bc12044b3dbaa57649014ee359af4076c6556782100f1a607c7bf1337",
+  "4c72d20d17ee9fcb9fb0aeea22639227950f0d53a25298f44274862d6fc34335",
+  "6a0fac01570a7029f3d9280b610c41f4f467308dcab03fc843a0b53a577d06da",
+  "202eab6ec19575b349d6e8c3ed4746b8e86c7300206ad5be8906af6f2d5ccdf9",
+  "fb9586108156679429ea81e522d82cffe3a379c9fdbd737324c430a23ab7e678",
+  "3977d76c7841b1f63bebc54f674bac370d5da0db645520bb68b9acc4b6af8be7",
+  "9678800f687d92a4ffd17a5dead6c594869c3f95846163c191ae06dd5f34bbd8",
+  "da6446a8c4ce020594cea798aeda9ab72e81605df64ecfc3487e1eac8c2f005c",
+  "d5e4233cb986adfab3c6c7329fad91ecd4af0dd0d9c7122d1058231d22245619",
+  "ed5ef2e82dda84b9834363669ecf14c2f9dea2d8ebd47e6844157d73a029bdd3",
+  "20386ba9e262db0c2a2c08fca0f85027c87c49aa14683d6e392f6af05fceb269",
+  "f4ff06ffd1357869f85bb2915cae4a1ea998c55ca25a39a138bc89263e4c1336",
+  "569fde1f7b6c56855f1a7fb29725c02c5b70e0220d3329b5c5e4d439bcad99ae"
+ ],
+ "reveal": "06d57b039296ff2cd40fd8782ea32a0ab71a0aeb70f2d3ea"
+}
