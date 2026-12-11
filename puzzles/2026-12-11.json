@@ -1,0 +1,217 @@
+{
+ "format": 1,
+ "date": "2026-12-11",
+ "title": "Crosshatch No. 72",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 10,
+ "height": 7,
+ "cells": [
+  {
+   "r": 0,
+   "c": 7,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "n": 2
+  },
+  {
+   "r": 1,
+   "c": 7
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 2,
+   "c": 7
+  },
+  {
+   "r": 2,
+   "c": 8
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 7
+  },
+  {
+   "r": 4,
+   "c": 8
+  },
+  {
+   "r": 4,
+   "c": 9
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 7
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 7
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "New sports embrace posh greens",
+    "plain": "Small cabbage-like vegetables served with Christmas dinner",
+    "enum": "(7)",
+    "cells": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Piano gets support to play to the gallery",
+    "plain": "Main covered seating for spectators at a racecourse",
+    "enum": "(10)",
+    "cells": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Tip up before the drop? There's a catch",
+    "plain": "Hidden danger or unsuspected difficulty",
+    "enum": "(7)",
+    "cells": [
+     0,
+     2,
+     8,
+     11,
+     19,
+     23,
+     25
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Relative putting us in the money",
+    "plain": "Child of one's aunt or uncle",
+    "enum": "(6)",
+    "cells": [
+     1,
+     6,
+     10,
+     17,
+     22,
+     24
+    ]
+   }
+  ]
+ },
+ "salt": "7238d8c0b5754df5",
+ "check": [
+  "f2fd5bc04a8d5e080dced02e24fe4821dd69d63d6af532ceb9a7a8f140456f78",
+  "7b6c339ac807f273b95955d9b07701971dd63cc4bb059eec3b57b2b4450d0972",
+  "93efb7c2a42222fc905aea2ddf29f198957ce83b802b764ec7c06e56b80b4f56",
+  "ed53572e71bd10dc1be356a91a429e7708da1cdc8ba0a36473ae4cfd7b15af33",
+  "8bc815f52e0127cd5064767a5684a19ef994f4849bf08d95f67206555db8ccdc",
+  "bcee23a645318cd2fd1ab8d5d29eff44586326aeb9602612be0562296f4c6158",
+  "08ec69e89cbfcfbfba733e3061b6bbffbccf9f647ebd03ca7eacca6b79d83e47",
+  "5bb83b3d57c1825cfef22dbec40b4db8909fa49152e8e8421b0c7278e0a096ad",
+  "d8e25d4d580549953d0b6bdf98a2a89b09d902d156e2c1e4d90bcc4dc96b0c06",
+  "2f02943f8ee1eb31ba557d5e83643004cfed9d58bf28c059cb37f6a5aeaf93d5",
+  "78b81034f4f78b3ebb1c7c7e86ce0ae5027ddbb3d6a45e087fce62a12334e8a8",
+  "011827e407cdd63cec8c380b921d12c929f83cb5b7cbcd2d7740c1e6a568319e",
+  "e9ed84428f3e0b7c95a86cd9b98b8a80bac598c30ec06dfbf3ee79464ac77a99",
+  "1f701b17035c1145540c214f84fcd0f0bf4b42809f5ef77f4fe612fe6ee1e535",
+  "ca608c90df795f74955dc35b58eced978167f7d639fd3c5b6483795ecdb606b5",
+  "65312e4750b63e08e89d2098fde3c9fd28f97d22680bcc86041f0fe486826a2f",
+  "758f2bf4057d0be1b653d0eb4115958890b366e7223ed9f3ee73fe9d9dec19a2",
+  "27ac6ab576e10cc2d7ea76be6d7010404a8f1b5454d368a6ccae06312b22953b",
+  "72b903e26e74e6d67820fe4e353be8001dafd460a817948d7fed0625987a52d4",
+  "ad56a22ef3fe889bff5070815875d56827c4b3b67a3865283f19f01478e1b8b0",
+  "9877fffa7174956d276158e2a1e0a6127c2c05ab4cc1436df1498c160d1131ea",
+  "27912c1def0c9ec5d58493b20dfc539c49db0903dd59ea747aa072442a624469",
+  "17c15e308f184ad5283f4001828a77eace1720718768f4aee7465621e149407a",
+  "6dff3ac05d8a1a65d8fe78c57f6c60b9462ec9e26b43ec8278458da926a0b818",
+  "8f796477b2a7a02a5484b6accf141d7ccb5ef444a8d69d89092167d103dc3c95",
+  "6de162d4a256789f69422e94ec925c048d8cb91ec80a44049f471aa1042fb61f"
+ ],
+ "reveal": "2a009d9a587ded4abb870bc67ae76ead014e0261c1a259329b62"
+}
