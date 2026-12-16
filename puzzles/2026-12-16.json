@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "date": "2026-12-16",
+ "title": "Crosshatch No. 77",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 7,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 4,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 4
+  },
+  {
+   "r": 1,
+   "c": 6,
+   "n": 2
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 1
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 8,
+   "c": 6
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Kill, we hear, with something pulled at Christmas",
+    "plain": "Vehicle on runners drawn by reindeer or horses",
+    "enum": "(6)",
+    "cells": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Quietly clears out what the postman leaves",
+    "plain": "Wrapped packages sent by post",
+    "enum": "(7)",
+    "cells": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Sherry-soaked pudding? Time to go through the cupboards",
+    "plain": "Cold dessert of sponge, fruit, custard and cream",
+    "enum": "(6)",
+    "cells": [
+     0,
+     1,
+     6,
+     9,
+     11,
+     17
+    ]
+   },
+   {
+    "num": 2,
+    "text": "You once had grit? Grand!",
+    "plain": "Ten times one hundred",
+    "enum": "(8)",
+    "cells": [
+     2,
+     8,
+     10,
+     12,
+     19,
+     20,
+     21,
+     22
+    ]
+   }
+  ]
+ },
+ "salt": "e1654687d196ca2a",
+ "check": [
+  "4339c4982a7b8f26f5e605e1f66498ed4aa46138cc6197e63ac9d1877c1e85a9",
+  "6b034b630157f55a2ac6b373727ba70cf9413279efe1bb0f97f15081db161b81",
+  "7f058a1f91eb48cc1767751312253a56fdd4a577915f8c1ec060b5a16ada2c78",
+  "4b4807693faec966c66a52a4ad0936c9211e8142e8beb51bfe0a927561f74152",
+  "cd6b62709a744ecf587e050d7f968cf6bf92fbe14f94985dd982b6b50238e340",
+  "5d63773f09ca98a424fb1b08f35367921dc31406bd929734ef80e79ecf070bf4",
+  "90ff5f56696c710a23e9fce82b4eb76298453d7814699de7c84b0db4580e482b",
+  "0d70137ce58be34c3ab4a97c6a68ee3b1dbbd331727c7657144418df684cd521",
+  "088b390744859cc6723de0abed5b69997a980d537a23476bc4731651ed3df356",
+  "c557b6e01bf1c7e9828bab7c4c558a9c6043518fec8a8244e591455d1fc19c70",
+  "d4127f91224a6144cdf2af01cd3608fa0b98c128951367ca3674c32323e69aef",
+  "80fa9c16c4867d90ecfe349443b234b284ed84d111db7a83941f65bc11cd4cdf",
+  "dbbfa7ae26e4577c76c3a56f0fd2976ee19a28a28fc397546597a3a7f95cd74c",
+  "ba1a36d2cb3cfe115ae77fe49a91c816f289e705b2b16d1cc615e3757c8b6aa8",
+  "d37dd5bb12ea6a2a0ef68fc9282d637895b9b536cf71a2df7841500b8f6e4ca7",
+  "cd38d0ea26a90b717c4eab1d5fe4352523e647c18a180c26f658537d1dd49a56",
+  "497c834b7b66442bf6d381666437da4953d447dd4f7d32b7843e084cd986f565",
+  "a42c95b89a4c7dd304f7e0cc93d031716ce5bc57395f14e77dbaffac66038556",
+  "f8513666f3959795373492e7b579ef4ffd2811d7c7cb3b53c4a07b855042d84a",
+  "ba9b569a8604fb5a71b911f85635a7f3ad7f1837e5a5f3b7f8058ab17c9002b8",
+  "fb07521308b5f75f411eda54249c9fd682eec3a95ee172160cbf04f07f5454a4",
+  "360ef3c4e941af6a6e2adae651f3c7cc3357941ae5c42d5f8b84ac19108df185",
+  "c55003c19ef797ea4fcef80dfd27dd5dfe8d352931a45b49a5c6f85c51e63888"
+ ],
+ "reveal": "35c0a46e5cc42b4cf9d0ef03139052a12559c36f76989a"
+}
