@@ -1,0 +1,205 @@
+{
+ "format": 1,
+ "date": "2026-12-17",
+ "title": "Crosshatch No. 78",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 8,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 3,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 6,
+   "n": 2
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 7
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "n": 4
+  },
+  {
+   "r": 6,
+   "c": 2
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 7
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 8,
+   "c": 6
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Pets cross back where carollers stand",
+    "plain": "Spot right in front of a house's main way in",
+    "enum": "(8)",
+    "cells": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Boss has one laid in the crib",
+    "plain": "Person in charge of a business or team",
+    "enum": "(7)",
+    "cells": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Event organised round artist, an old hand",
+    "plain": "Long-serving former soldier",
+    "enum": "(7)",
+    "cells": [
+     0,
+     1,
+     2,
+     3,
+     8,
+     13,
+     17
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Key stage to finish",
+    "plain": "Traditional story handed down from long ago",
+    "enum": "(6)",
+    "cells": [
+     4,
+     11,
+     14,
+     20,
+     22,
+     23
+    ]
+   }
+  ]
+ },
+ "salt": "51538766c48c9f56",
+ "check": [
+  "b4d234bd0e30762696f5636630ae8e18a956f1da36c1dfb4541842975debb508",
+  "0b640af4202b84a2c33c75e7fd61a711040161c54f8c5e3cafa473240f185011",
+  "3af95e834b79a28dd8ad827d0f7870a2d67d07ace2eb1cdb5af2ca0f9a248814",
+  "bc9a2734b7c10145d67a806cdffbe28b9ed45b40ff2ce0a856cc7dcd46478ca3",
+  "d4749574e0f2de1fd535e43c63e7ac08b8c6dd9feca81e62a3d08bc0039bcf9e",
+  "2cb57ab3ef7e07d08e2382b196383866898bb57a055a7c78711c60735f2bb5c2",
+  "e9d299ebfbcaf1c51f02812558011cd49a6975c183dcf02f5bb58e195ad42bde",
+  "d50008786e810835f14146d47c3ea56ddc63d15bab0c4ab6cbd826c0d43a41d5",
+  "be6652871bcefd63c60da25a8605ba0dbc5546ffe7792b14c1cfc69eebce2445",
+  "cbe280b1fb937dbcf0d2748a802a5094f8d7dc916305af552bb61fdb20195f8c",
+  "e936c3711e95aa932b9d99b4a80e1bde4fc817f924f7f80ad22ff15b38078c6f",
+  "f5483f28429ccc82d7a33ef41125039ee8aaf06887b924025a36b32be92abb73",
+  "9f3030774f6225ebf566fefd83bd09f619f7cfc5e91da4968902e37da96a89ee",
+  "ce87be3cf4e8c6e93f007113d731944a64520c38f81725429e8a1603351fcfda",
+  "8904ca0fe8772c617563d11270bca12e58fe4714d274d023bb5176a83db4d9b5",
+  "e5c5ef23c5985f50ae2fffd776475d2c80c9ea748657647b92eca10a705eecdf",
+  "d8a573ec18f677fc47fcc230b74c73f834ad8a4a3ddcf846cbd2f868af8a2afa",
+  "b3039c994129b83a3d60044ffbc1c05c4cfe1f429c6c9b9fdc2cbfc5a530a2a9",
+  "974460e70470a883ebbfa0ac3f16ab634ce85e4252917e71e1292220657ae2a5",
+  "7c6147c1e0fac7603ed6718654a9a4fcdd82d2dc65f84c23fe50ff22ad85b3ab",
+  "51c59b0ad9b26b95f5853edb57e388a546df56e10af402094e2c3a0f280728e9",
+  "6beb3750ea4e682bd69ebdeab5f7a9db48734fc0137ae6abc35de932a1976882",
+  "3f1b8b61ed33527ba09bd977ae68d0d4393c146e35c6560edbb8b31e499d0b06",
+  "6f4c6fb0f912356cfe1693e0341edddd2f3cc23583ea5370407aa88d3e8c7b5e"
+ ],
+ "reveal": "71c887ae8cbb5b5a36ea0d33893fed7e0ea602283ce08ee3"
+}
