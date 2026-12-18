@@ -1,0 +1,199 @@
+{
+ "format": 1,
+ "date": "2026-12-18",
+ "title": "Crosshatch No. 79",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 7,
+ "height": 8,
+ "cells": [
+  {
+   "r": 0,
+   "c": 1,
+   "n": 1
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "n": 2
+  },
+  {
+   "r": 1,
+   "c": 1
+  },
+  {
+   "r": 1,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 1
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 1
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 1
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 1
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 1
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Boy's set, we hear, as day closes",
+    "plain": "Evening's close, when the sky reddens",
+    "enum": "(6)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Muddled pales with piano, fruit for cider",
+    "plain": "Round firm fruit, often used to make cider",
+    "enum": "(6)",
+    "cells": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "To climb, one inside a peak",
+    "plain": "Very high and steep mass of rock",
+    "enum": "(8)",
+    "cells": [
+     0,
+     2,
+     5,
+     10,
+     12,
+     14,
+     20,
+     22
+    ]
+   },
+   {
+    "num": 2,
+    "text": "King's irritation in French cookery room",
+    "plain": "Room where food is cooked",
+    "enum": "(7)",
+    "cells": [
+     1,
+     3,
+     9,
+     11,
+     13,
+     18,
+     21
+    ]
+   }
+  ]
+ },
+ "salt": "7763625bc0372dae",
+ "check": [
+  "90c708be26b58e177c288341fef5fed6c790b64247ff2f2a46aa638488c9d44d",
+  "17a5ad2f10a3efabc1db5c931f84d7cd002c7ddd5e930d833d7d33c7e265bb86",
+  "9ba1236315ea6b3b3441d96fbed034723d8138ba8a36838bc7e7c92940a5d42c",
+  "ecb88d1889665bc6fd994cecedb4230a7de6526bda495d77775854f1c3a3ed9a",
+  "db7b908639a154b6b2ddc711020ea017b46ebc4940ab588b3f898275bcc2f000",
+  "f459d1aad2b6dc165ea4f6093ef8709dfafb378b0d519927e2e1ebb856a5f62f",
+  "9bcfbee611c47afb2cd00c428ee07170fd075fbcd136ef60a41f31946605773b",
+  "c1a7e3161673b231de2d3340566b45ec00e769de7faeffa435c1c1e7789f44c0",
+  "eda94e2e11a9276b300d593a431ec49635e898de15c0a4971558722587aeb8d2",
+  "d6bcca12902692c0bc936903d3b0ddccd97def6e00e40ff6927448fd533074f1",
+  "3aa6c2b527ba1e48289ed89f7f3f574d541912a3c4e3e3504a9288078a08a208",
+  "fe161722c0fbf64d1c9a5d1ce2e042573a25ddbf4b52598be3083237de7e2883",
+  "07c7aa5df346bf4e21f74e670f835e781e435d27c6c80ee8c5deb900b8414571",
+  "22840bbeea920402dffd7d8f97998c5858845735a9125a146f66504ef2fd2d7d",
+  "09c76d8a59644b9aec9b12e4c0cd6d088b77d5c2e89d693fbed7e39003fb13fb",
+  "b68b5bbb4d824c2851deb63efce27fb54a87a954efbc50b5ea960bc93cd34a75",
+  "d8a3ea71c72450c3600113e97d8b9fb27ece06074af41316a9188f04145af785",
+  "482118d933d58078d2fc945044448be308398555c2961ec0b7d27594511493c4",
+  "55b0af201af7b8e9e989c311d5428227e380ccb9973c1e64e6946bcd72b23866",
+  "74d4f809caa66e0591336d41e75ad2042aa1efea6d5b54083a4147b2782be9ee",
+  "89ea4a5f2bd5bf572f8cc9a3ee278950269c026f676226b023abf8bb498f2af3",
+  "084faf2a0e758b696bff86661cea1d0d10b7d832073359d73431657463e15750",
+  "a9490b977cc90c761f71e9299d80bff7c721cfc42a44aa530f867c8a17bb9b03"
+ ],
+ "reveal": "c19b3c04a590c8162905d51fb3a2c6285e429a16e03393"
+}
