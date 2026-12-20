@@ -1,0 +1,217 @@
+{
+ "format": 1,
+ "date": "2026-12-20",
+ "title": "Crosshatch No. 81",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 10,
+ "cells": [
+  {
+   "r": 0,
+   "c": 2,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "n": 2
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 1
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "n": 4
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 7
+  },
+  {
+   "r": 6,
+   "c": 8
+  },
+  {
+   "r": 7,
+   "c": 2
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 8,
+   "c": 4
+  },
+  {
+   "r": 9,
+   "c": 4
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Where trains stop in the south, a tot in trouble",
+    "plain": "Place where trains stop to pick up passengers",
+    "enum": "(7)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Shower with beau, reportedly, makes a coloured arch",
+    "plain": "Arc of colours across the sky",
+    "enum": "(7)",
+    "cells": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Time with are sure is jumbled, which is something prized",
+    "plain": "Store of valuable things such as gold and jewels",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     2,
+     6,
+     11,
+     13,
+     15,
+     22
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Witching hour for middle knight, we hear",
+    "plain": "Twelve o'clock at the end of the day",
+    "enum": "(8)",
+    "cells": [
+     3,
+     8,
+     12,
+     14,
+     17,
+     23,
+     24,
+     25
+    ]
+   }
+  ]
+ },
+ "salt": "e1164cc4fd938b9c",
+ "check": [
+  "b56f6697ee4a00f0af88d18fefca87fbe3c3530c646dd0ccb788737a654bae53",
+  "57875f29ecd8c0f45c75fd2acdd3a10b379e72a97f35c3421446654a94b57e97",
+  "22a4a11c19bed6e06cd0e4fc76b9784cbfdb665c06f05a386a4ac97a59a0ddcb",
+  "4d858cb284fa3a6326388a4373db772593a8881a143abda37acb38e5ad426ea1",
+  "3535c6eee2c008420019e3e680614d90ee88b54fd9e02347879ae3a411c9a872",
+  "4700ebb8b5d8be0e718d65ce0bd4237b6fffc5c3311e2920c1a485e2158bc48b",
+  "ec0427a0fcacb4cfb44aedcb751f576ea34f2367152352f8110b24e8f246a594",
+  "5730ce9450cc9fc25749a5787376e85f073fb0f25edbc0ae1ba150bf9919dd7f",
+  "6e79b1bd6fe61a755dbb9648e0a7ac97606fd74ad3b0f601a2697a8caae44904",
+  "f274eba562874b9998497d264adfb1a5a31e0233398202cc42e1aaf3bf282036",
+  "9317bfda1832982375bd1d6f77153638f6cf7d6b43668d42803f0ff80a85e933",
+  "4a3636be5ba50b5a28950e9fd0ea03054f172e7dd94f95d6d64fa0f5b334fc74",
+  "021bcef84540b90768211452b6a4a91c7a2ef4d2fd5203ccea562bd88333e2b8",
+  "b78da06938f2eb380903caed8b3bc3969c334660c41d5ab24bfd50ffa7c386c1",
+  "4cfc69865ebb809a01aad531550e5fa1e90146784965bfe700139416962de741",
+  "f2affc801d9321c29e5f846a40b2e48f3965ddf2a0110616db877031f54c0280",
+  "e5a34a6216853f5826eea03fdf4b41d606f71a92e8e106c87c939cdd547153de",
+  "bee56a340a462c6301942d0ebe3ce928df7f73b6c71a3d906e1b20ef3bd3997b",
+  "4a77c0668d6e7d3f5a831058fe4ef7e2a5b62bca58528b2cdc50dbb38ef6bb14",
+  "2ad35ec263a37a6ab09459d00a319d992ebd06d49298f6523bb90260f0e9a26b",
+  "a66cf5ed4f373d124918b642f2a573ae55334fbddacaff283aff62940c2df937",
+  "689bf4008104c0413c0362d089766d81a92adf44e73f051549634865d1940335",
+  "31bcc87d4147cb9a69a76bab11ce80e1074cd5c2c2ca7647c8c1ff7bff440139",
+  "f1e723b3d59e6f9ed8af1743bfd661da811d0743121b3e64c3b2af29c68a5771",
+  "2c94e828c54e96a5716c14c0f58f10a36ffdf18918b529a7564c7484ac7f26fb",
+  "0889466f228e6d974fc1e8865f4d8b7025a8893d5cd509c7005839a16d285038"
+ ],
+ "reveal": "47bb53a6b799a49d7cd6a1acfa1d9e8db63d850388be9e3fc3ad"
+}
