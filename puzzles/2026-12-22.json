@@ -1,0 +1,229 @@
+{
+ "format": 1,
+ "date": "2026-12-22",
+ "title": "Crosshatch No. 82",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 4,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 6,
+   "n": 2
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 3,
+   "c": 8
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 6,
+   "c": 1
+  },
+  {
+   "r": 6,
+   "c": 2
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 7
+  },
+  {
+   "r": 6,
+   "c": 8
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 8,
+   "c": 6
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Boundary throw, we hear, is a projection",
+    "plain": "Prediction of future weather or events",
+    "enum": "(8)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Grumpy, with one inside, worker makes a roll",
+    "plain": "Crescent-shaped French breakfast roll",
+    "enum": "(9)",
+    "cells": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Run through sheer nonsense, holding attention",
+    "plain": "Practise a play or speech before performing it",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     2,
+     7,
+     12,
+     14,
+     20,
+     25
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Cloth turned up with earth brings a prize",
+    "plain": "Ring of flowers worn or hung as decoration",
+    "enum": "(7)",
+    "cells": [
+     3,
+     9,
+     13,
+     15,
+     22,
+     26,
+     27
+    ]
+   }
+  ]
+ },
+ "salt": "90bdc7746648c9ba",
+ "check": [
+  "36861d86801cdcd352feebc05bf9841732c35d4d50b06025015e5cdd62885a54",
+  "6c220419e7e4bd1b2381abae1aef4ad2c1234eaaeb130a7e2e62be9a083b3cf3",
+  "ebc87ac64e74b50777413d5ae3de957c710deb1a4adbf4ebc1e8569372cda05e",
+  "4e7ed01d8b8ecc58986f2c7ed364cf06441cdf37421f2dc5887c3f11c8ab0a16",
+  "c509373652c003bab311823ace6b2a087fb6de83a58f61fb6d0f183c9d401279",
+  "469b6424a7f38fae118aca500e8c26f154637c48bc41001be7e255069323aa13",
+  "a4e7650149b7fa1684ab7e976ce56ba58f8b655a4261910e86fe322c1ff80151",
+  "dfe6e0645d77e29f58789f6d3f6471ec0fbcf3f656f8efe9e7ce422b3323d5c9",
+  "100cec32fe7a99dadbd805aa1fb968886d4736cbbc9e20d949205f533fb404d9",
+  "130a32845e8a1ad7b4382a41142e75394bf8d841c6e49729ac27c9b514a51f85",
+  "df07d07d8f5ad6fbe656ec3a8f4bae8b55c4c498768ea72a5779005cc70c296e",
+  "8387348c48c0295db0b679f24b2df840a990fe0b84cc3c0cea7eddc96a74cf22",
+  "b791444cda8d808545fbf1503cf92a8d0397fef508ec73b1d72a26fa93b10b34",
+  "59a0e619bf4f71159fff234c42fd24a855031bcc97d302e119f075d676a054f1",
+  "0f4e3d3c01ddfbd1e4f02ed042539484713868b1017a6d3071a2c02e1a826f9a",
+  "eba34bcc4b4d2cdafa8c9bd413ea82ded5c9c054347142e9c818612c40540452",
+  "d5255b08ac12cbcfeb3be0f22f7e3fd422f6c0e40ebe155a959eeaeb321407be",
+  "0c3e87e763c9441fbecfe56ef2707be3ee921f7e2a339bd1a355e7f47d116279",
+  "d12a467252e9a9f4903c9d2381997496daa3d5a4dca53dc71bd885a5626743e1",
+  "a072f680ccf0554778a2aa0d3f910423bc6672c776c6586c4a685fc9116a3563",
+  "73f45c2b3098a347b0a8791a470e90dc9eef7f4b91a1ae42ee55d169134fdcbf",
+  "b0ff0420884e545361b81a7ae1004d3eab57d34e034d4786690a770ce22f61e3",
+  "4866f117703abf672b161cacf5304405d0ef77e62206a3e7b2f613015c5f2301",
+  "1f71c333c200fb9b034a835ffe08914ec157172e9e52ab940295b619ee6dd9a8",
+  "18e5c9b5ea717afd714c408acb98e2185d55455e1344d30ab1c4e867f6a17fc8",
+  "7e0f8b300b9b9b3fc03e2b8fd84ffcdadaf4ef7404fde9d6f50c1d585453350f",
+  "f02faafe859a797d87beb4d7b11854da58001ffa62d8fc44fb346eb87c4e9d7c",
+  "d4460c3e58d266a3f2609b0ab635dc801d5d2226a23e764ac4d3ad350e224212"
+ ],
+ "reveal": "dc70485d5cd58c4a7073786877ce2ad3c9736944d6fb8ae571556aaf"
+}
