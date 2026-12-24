@@ -1,0 +1,223 @@
+{
+ "format": 1,
+ "date": "2026-12-24",
+ "title": "Crosshatch No. 84",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 2,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "n": 2
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 1
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 3,
+   "c": 8
+  },
+  {
+   "r": 4,
+   "c": 2
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "n": 4
+  },
+  {
+   "r": 6,
+   "c": 2
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 7
+  },
+  {
+   "r": 6,
+   "c": 8
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 8,
+   "c": 5
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "The cleaner leading troubled Natal is a pretender",
+    "plain": "Fraudulent person who claims special knowledge or skill",
+    "enum": "(9)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Rehearsal without engineers brings appeal",
+    "plain": "Formal written request signed by many people",
+    "enum": "(8)",
+    "cells": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Story's competent under rising criticism",
+    "plain": "Short allegorical tale with a moral lesson",
+    "enum": "(7)",
+    "cells": [
+     0,
+     1,
+     2,
+     6,
+     13,
+     15,
+     18
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Crushed coal around the shaft reveals an ancient temple",
+    "plain": "Temple of Jupiter in ancient Rome, or the US legislative building",
+    "enum": "(7)",
+    "cells": [
+     3,
+     9,
+     14,
+     16,
+     21,
+     25,
+     26
+    ]
+   }
+  ]
+ },
+ "salt": "ffd84d68b116cdeb",
+ "check": [
+  "a4b3b6dee6c77c1789bb861603b5e1860f371d38ccda8e597c943eb2056413d7",
+  "191e8ab38e2909a07718ea791ae7ef7f397f943dbcd61f0939f30d098c1d08d8",
+  "2268e0316fc3cb8e2ebd3480fa99450f0b1c50bc84f929a71c83a5723572fa11",
+  "23d49463806712713d7962aec6152368db3e5bb8acf343533844ce0be008f1c5",
+  "b45af93cbe6aaa297b9bc2edf821d564db531085c8d1e92178261cb5b2ef8cf1",
+  "94b51be415e3471e94a6a94429988d0ab72c5e4a69d5adc03e81ab7c40f5e032",
+  "b98d6eb91f1231d3f2a19012959c1e64f24ca623f4765b0350ca511f40ae47e0",
+  "fa8cdd629170a518c2e9f861069d608c7850d9fe10da09097c4ab6ec9f29e5ba",
+  "0dcb426d296ea13d120e7213095a92401034bdea7749a44441c7c3206a35010b",
+  "9468a74b992e317e922064b31bd33ffcce5595a2dae122b6dce40a7b52005408",
+  "585cb2595a24d6cda405a9a43c21126a49952cef9eda3379f05af09ca5adea4d",
+  "fb5754f3c2761374f000eeeebdb4bcbfad1be36fcd7e0853a460ce1be59085fa",
+  "6eeb368cb17cb369213a9ec322b4598f7cc78b603ce1030a6f92f758df5cba21",
+  "130986c415e0799e44c1d5356be9095e46a4507b2ec76b7cce00124891d0f3a6",
+  "490420c4a83e2697e28af9aedd3932e0f2c75f9ab7f36fccd05b04cc7d53e27b",
+  "e1eb37a7f2412db1b8df1e9e245f2af295aa644bd305c7114bfbc8051169dde1",
+  "36da249530d6cd9635bb7274505fd366da6b7f173ae31f40667b2c85a2beafe4",
+  "aec0ef2ae68cc4675dc5692778654911c44cc816b6528696c0f7f6971d769c0f",
+  "be1512d547d524c75e951a03fe6b9292ef5d726c27dc975d1e1f65499ea6cea9",
+  "358dafd04d7780a9fce8be21dc41a4094533f657602f81cf399a5c8aa14340a6",
+  "a4d526f01b6472b54f3ffecad54938e09cd2b1505dfae96dcab9e5a3c72b674e",
+  "41b4c1caa2c957be4f9b3a8c16c75743ea08fbdb0df40a7a2d55ef45d03d9afb",
+  "182302543e166d287073a964c9d811c2640df5f2fdcc0e10ab1aea3de5dbb01a",
+  "e7b62639f5994c9b1a0f565fb8343f3617beeee8af39d401ad2eb61675e1eea0",
+  "2bf4ee9e86c2ace3e905f9bc45019c7b44124675147faa39d84b3645176eda49",
+  "50d835669b47c4a05670bba84cb0d86b4c1f126b7531fd3dbeff3c32376575c4",
+  "4898bdb52cf5eacc0aa353c8691e791409a9a37dc5c748d30b0c97e9fd1842d1"
+ ],
+ "reveal": "69237c937aaaca7981b56510126a781136aa6b012e8b7ccce6a227"
+}
