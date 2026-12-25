@@ -1,0 +1,235 @@
+{
+ "format": 1,
+ "date": "2026-12-25",
+ "title": "Crosshatch No. 85",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 10,
+ "cells": [
+  {
+   "r": 0,
+   "c": 4,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 6,
+   "n": 2
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 1
+  },
+  {
+   "r": 3,
+   "c": 2
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 3,
+   "c": 8
+  },
+  {
+   "r": 4,
+   "c": 4
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 7
+  },
+  {
+   "r": 5,
+   "c": 8
+  },
+  {
+   "r": 6,
+   "c": 4
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 8,
+   "c": 6
+  },
+  {
+   "r": 9,
+   "c": 6
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "The champion female horse, we hear, proved an ordeal",
+    "plain": "Frightening dream or harrowing experience",
+    "enum": "(9)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Flirtation losing its head leads to marriage",
+    "plain": "Formal pact or union between states or parties",
+    "enum": "(8)",
+    "cells": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "The mongrel on tattered satin spells ruin",
+    "plain": "Hanging lengths of fabric drawn across a window",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     2,
+     8,
+     13,
+     18,
+     23,
+     25
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Portraying one absorbed in yearning",
+    "plain": "Picture created with brush and pigments",
+    "enum": "(8)",
+    "cells": [
+     3,
+     10,
+     14,
+     20,
+     24,
+     26,
+     27,
+     28
+    ]
+   }
+  ]
+ },
+ "salt": "6174d6e896ad12f9",
+ "check": [
+  "2856ac041a8808b83e33631e739fd13d0d156a588c290f6a19a6a26cd7f98886",
+  "8f6ecbedc593b016246448a92fd195a4d6dfc13db4e3f0a420582bea10c3b187",
+  "4464826d12c66844597615c04269ad75bd3de3193989dae3fd618a9b0ebccccb",
+  "6dbb8d93689917ce5dffd0d908b91d984bae773ce743493eea78afd1b0439bef",
+  "db354ae017e1487b298aacedc89096df238d6cc88de465c196b6b17e066eb74e",
+  "61b9c7380af8be57587d87d68be4f7708fb2b88426648778383d0818e082a64c",
+  "7adb8114a7c27defa5f2fb5e847da2aa16ee2a6c2083812b6156f8cf02c63ca7",
+  "b03ed68944e9b70bc25dd64b868f19480f0d833c6667d93960679ee2aeaf9d5c",
+  "390e28e91d834e0c19dd6a5019331995f5b385c5c3865970613ad5e67e1ca603",
+  "32f129c214b8c952b3c969195d8712ef22de18f9c81c38fac418f2259db64b6d",
+  "c33525dd7ab62d45cc23a81556604dbe8694484d9b1d267b60dfcd4984cc1f4e",
+  "d9c2b6de5fbbecf51532c065a55b62c99f662f40f3a77f17482c53d10558ed80",
+  "9c17e6e84d30e4c7a418d9a9e111708a8ba1971ea71cce793768c1d6f6fed163",
+  "179a099858d2732a5fa93caf2ddde3c67bbfe4c54b65aa4bdada5ae7c735618f",
+  "edae3cf4d978132f04b702b51726438e66e42d5bf10e7de9df83b7928b935a19",
+  "b4231147f864157b5d29e713f6bfa69f3c38c4c127a1ce4262127001aa9e3b51",
+  "3e2073623029ea4014e9157d634415bd9ff77d6bbc9ce1d55589b20ea1c985ff",
+  "44dde228f676bee212d82a7e94f339f73ac6a8ebda28f12d81cf2943594838db",
+  "05391619e9753905207f500d59629bcd3dbee4ad6d80c00188e4e9bbde03d4d6",
+  "65cd80412ebaa50ba26dde87a37ad73eec9aa7d21db06633bdcdc4cadd854b18",
+  "7b7c9ea1b90025510d061aa2710472d0624e2d089b604af2bdd2a43b5e7cf701",
+  "4b7cd8492ac14a6969fb27d78b747f679db96f1a1bfae7a66c493ed7e7b66982",
+  "beecfd34f71d16dfecc723fbbfd10cd0e2d0758e2287cede678b50c61854e125",
+  "42315ece4ac7803aae0a58f22710ae2abbcf3907243174c0c1ea6e17628c7f4d",
+  "d6e23dcd196ce4abe926d3486681f7d58651fe2eac1016ea4cec51f7a1e359de",
+  "1d1d0ab2d31f12c6f8f8081077c10d592c8cc3a1cca808f63c261ed6aaff07d4",
+  "111bfd2249de8117040ed8a07205c77d67ecee01f9630850cbd8576a21df5a60",
+  "a88e2ae9c198a9685104af199297be90a02f0d7907c1da97cedd8f78524c9b05",
+  "04137dc67d3b9dc02403a0b1253bd27e13fb6467ef082a7ff7a35a13a05bce2b"
+ ],
+ "reveal": "dec5cfc05bb6469cf597541f46b76bca3ca3a9a8e7368e79c40c334702"
+}
