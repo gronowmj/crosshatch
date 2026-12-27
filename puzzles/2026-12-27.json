@@ -1,0 +1,205 @@
+{
+ "format": 1,
+ "date": "2026-12-27",
+ "title": "Crosshatch No. 87",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 9,
+ "height": 8,
+ "cells": [
+  {
+   "r": 0,
+   "c": 3,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 3
+  },
+  {
+   "r": 1,
+   "c": 6,
+   "n": 2
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 2,
+   "c": 7
+  },
+  {
+   "r": 2,
+   "c": 8
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 1
+  },
+  {
+   "r": 5,
+   "c": 2
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 3
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Delay held by evil in settlement",
+    "plain": "Small rural community",
+    "enum": "(7)",
+    "cells": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Racket from disturbed red hunt",
+    "plain": "Loud rumbling that follows lightning",
+    "enum": "(7)",
+    "cells": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Hearing holding roll in court",
+    "plain": "Court of justice or panel of inquiry",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     4,
+     10,
+     12,
+     17,
+     21,
+     23
+    ]
+   },
+   {
+    "num": 2,
+    "text": "One on set arrived with sun god",
+    "plain": "Device used for taking photographs",
+    "enum": "(6)",
+    "cells": [
+     2,
+     7,
+     11,
+     13,
+     20,
+     22
+    ]
+   }
+  ]
+ },
+ "salt": "ad0a0432dc90aeab",
+ "check": [
+  "3a5ddf843592c0296d8aa11ede462d50ad0b877b104869a7835323ce2b82f7a0",
+  "d326932608cd8c481b2be076546fe15d466ba36446f1f9d8ff8727aa5f1ec154",
+  "b95cb7379ae70aa43229fd085b246187a92692641a7b4df695d142434af44147",
+  "850433456ebafbfb0422914862e1a34f62b9bdb97ec707038193cc0003a30ea3",
+  "f73cd33874d0349263b04e69578f4085b727041c978f323cf417bdebc5bbcdb8",
+  "4759b17c6bb7f3f75e28f0ea40678e292d8688511e1412e840a63ddbfa905a83",
+  "9c932e45bd9408ac17d20db39a946a500a5f956a37d98c5ac351d45d327758ef",
+  "38220293cd8f2d25e668baacef2a5693280a4b2763b6c34be1f21d30cd4807ec",
+  "9c76a2a9b79b8990d68baa3cf7f038fb6af9977f872a3eae789f0522bcfd3421",
+  "b98adbad139bed56048716bce949ebcffed1a90600a994d91008a31a92140a30",
+  "708e1ee70b627ca459da276971abfad9350a3c53a55a41795f0d51a490217239",
+  "085a5ed282b0a334c7f3525ebfd27ee8e8d963a7e1f1bd721d4858da7035d323",
+  "f8c8d414683fd1127ef67ffc77468161e324c8e0e4c121d5448c0922cf7adc67",
+  "9df20d29d0c58e46982d0cc4c000882665434f72282885bd40bc73a834e0fef8",
+  "4f0bf4a9e4bfe6d59e3508c63bb9158d9f2145989c5c2971dc35bfa68a3331e6",
+  "538beec4019758dfe20914504ecf7462da63002f10a875429560ebf81fb6e386",
+  "43d9031e6557550a6061a5cdd4cc9a0df5025ec255c9173792f3f486257fd78e",
+  "0f6558ff0553bc0249a8712384dea0825f9dded3f18a0e08985c60aa9d011985",
+  "e1675b2cdcc9d2012693ca52b2f07d394068ff5f95393765459eb80095e2c548",
+  "48ec287ee33a65bb51585131585c4bc42d6cda9e2f0345fb9221cd46c50cde79",
+  "d61d8e0d7e8ea895492eb35b2111563b040e5f4fc9797dc3a771fbf3ca1320af",
+  "17941e9dabbfa1d0efec9ec06e828b47a048c41532941bd8f3730b7a792a58e6",
+  "b9f6a0c9a63c21a14e64bb15a10ab50dcabac4c285a495291f7830e1af2117f0",
+  "9046452bca3c17656a9a380ce9653a3bacde4ef3addb185c2078bda45d475a62"
+ ],
+ "reveal": "d54b14442f663ef0f9d84f9fb17136147feaf3c77e8fc470"
+}
