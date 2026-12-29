@@ -1,0 +1,235 @@
+{
+ "format": 1,
+ "date": "2026-12-29",
+ "title": "Crosshatch No. 88",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 11,
+ "height": 9,
+ "cells": [
+  {
+   "r": 0,
+   "c": 3,
+   "n": 1
+  },
+  {
+   "r": 1,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 8,
+   "n": 2
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "n": 3
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 4
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 3,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 7
+  },
+  {
+   "r": 3,
+   "c": 8
+  },
+  {
+   "r": 3,
+   "c": 9
+  },
+  {
+   "r": 3,
+   "c": 10
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 8
+  },
+  {
+   "r": 5,
+   "c": 3
+  },
+  {
+   "r": 5,
+   "c": 8
+  },
+  {
+   "r": 6,
+   "c": 3
+  },
+  {
+   "r": 6,
+   "c": 8
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "n": 4
+  },
+  {
+   "r": 7,
+   "c": 1
+  },
+  {
+   "r": 7,
+   "c": 2
+  },
+  {
+   "r": 7,
+   "c": 3
+  },
+  {
+   "r": 7,
+   "c": 4
+  },
+  {
+   "r": 7,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 6
+  },
+  {
+   "r": 7,
+   "c": 7
+  },
+  {
+   "r": 7,
+   "c": 8
+  },
+  {
+   "r": 8,
+   "c": 8
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "When the lamps come on, we hear the man in armour drop",
+    "plain": "Time of day when darkness begins",
+    "enum": "(9)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "num": 4,
+    "text": "A crooked post will ignite unwanted public attention",
+    "plain": "Bright concentrated beam directed at a stage performer",
+    "enum": "(9)",
+    "cells": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "The nation's leader lost his head over someone who calls this place home",
+    "plain": "Person who lives permanently in a particular place",
+    "enum": "(8)",
+    "cells": [
+     0,
+     1,
+     2,
+     5,
+     13,
+     15,
+     17,
+     22
+    ]
+   },
+   {
+    "num": 2,
+    "text": "A form of address at court can conceal a joke",
+    "plain": "Impressive dignity and splendour",
+    "enum": "(7)",
+    "cells": [
+     3,
+     10,
+     14,
+     16,
+     18,
+     27,
+     28
+    ]
+   }
+  ]
+ },
+ "salt": "f59facfb92f0d2f0",
+ "check": [
+  "1a95785eb36c22551683733d8a8e24e675f0eb4b2c2692cf69b3ddbe30e62c19",
+  "768c30884a168fa716f9d2b3656f93dcf706bb4a7afa85e8bd6b7d6af04b1360",
+  "9e6bd37179b6b416eb78a376061eed43f92c5fdab176df6eb5631cc58c9d3ffb",
+  "d33e58f4653540c1338d1de33a8cc3d5b3518fff1e674652406319269bfda498",
+  "8ccdfa7ca11676da6f0377eaab6bec62903893b5d8cf3f726963aced0bc8c855",
+  "de21bd8049b47e6da899ba53958e1c7cf38046911178c7dfc34427263f5a79fb",
+  "ee78316c1715b790837d7cd1121bf412b58965c7dabf87e9291b4a1e16e6297f",
+  "300d55f75997e1244478abe61ba71892a783f0c864d4adfa706e1ece015bd6ec",
+  "9ee55b2e5cd4d8f729e807d2623a3bacbf81c9d6eb3108002d1aa387b1d9c7f3",
+  "6388dfd364edf68281a637734da0aacd9e465c8f6da7d3d2a966d3d092edb07a",
+  "1e3576b863c0f461e262137af2de5d386b82b0851a5d429e552c0a8236d18c87",
+  "1888d8ec40df3e0a253d84549020cf9dd1e60dbb23a0297ece0081809270d738",
+  "e24d7d7b5287695e47c3797858d8c5b850de6020c172f10327c6b66c36de158b",
+  "5d8ab7944ce1afb706f1cd0be93abead1758d582c71a6b3e56532b50c1066fb9",
+  "63b792b368c7f3b3010211df4a9a1870fe0c64ab66f6a93bc6d6a6839f6d6858",
+  "5a4821f886088e92f3bde974b63449b1bed75dcb9569174cf50fba5e1550dc7d",
+  "98aaf02c8c8edc08a35422e4ac219d0536a4076af5743de76085404a56284fb0",
+  "3b47c2728a89ed7c7b7c24cd0fc5d76dee9840c8a94bbcd150440780a8cbaeb8",
+  "029dd94fd031f4832d447afe14c4bdf8f04ae7468135789d2bae608a336b2b78",
+  "6f4aec3a1095e3f223eba2e45bd0f582205f8e419ecee02b6246f6230692be41",
+  "67a80b738bf8efd8d3ad4c19bdf87078f330c32efa6de8d59c735b57a947d8a2",
+  "94b5e4933e1ab75535aac6978be53c3c0f765c05b467f7a4a48e7e54226ec91e",
+  "051c9521948fa362b48a03e8400a658770cd32b3082b76566a62c65d2d9e3686",
+  "148d41fc842878d4bf8c94c6f0c51228ddf52aba3dce60f46c34ef5332214d75",
+  "47cb8466c885492557ba8377dfe3b41841bf2739bcf3c2901c8f068754bfe80e",
+  "8937c720c881e5cc409f3f4cb8fb6bf9357db228f17f39fd984959dff28ea385",
+  "af01546a9961f7e6d2400d82404ae1b9decef94255cc83b1ee73838ab1787d9b",
+  "7f9de98e95e3f57632ed6a56b7f1a7460763b27e26e04d3bbdaed29a5d2ffe37",
+  "65d230f59fe03b95609ae47583db211f507f79a279aaccab47050caa7710f6b7"
+ ],
+ "reveal": "db556859bc52ca6d50dcb2583a08ffe3d95f863e11834654d17205c894"
+}
