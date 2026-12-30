@@ -1,0 +1,205 @@
+{
+ "format": 1,
+ "date": "2026-12-30",
+ "title": "Crosshatch No. 89",
+ "difficulty": "Tough",
+ "setter": "",
+ "width": 10,
+ "height": 8,
+ "cells": [
+  {
+   "r": 0,
+   "c": 3,
+   "n": 1
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "n": 2
+  },
+  {
+   "r": 1,
+   "c": 3
+  },
+  {
+   "r": 1,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "n": 3
+  },
+  {
+   "r": 2,
+   "c": 1
+  },
+  {
+   "r": 2,
+   "c": 2
+  },
+  {
+   "r": 2,
+   "c": 3
+  },
+  {
+   "r": 2,
+   "c": 4
+  },
+  {
+   "r": 2,
+   "c": 5
+  },
+  {
+   "r": 2,
+   "c": 6
+  },
+  {
+   "r": 3,
+   "c": 3
+  },
+  {
+   "r": 3,
+   "c": 5
+  },
+  {
+   "r": 4,
+   "c": 3
+  },
+  {
+   "r": 4,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "n": 4
+  },
+  {
+   "r": 5,
+   "c": 4
+  },
+  {
+   "r": 5,
+   "c": 5
+  },
+  {
+   "r": 5,
+   "c": 6
+  },
+  {
+   "r": 5,
+   "c": 7
+  },
+  {
+   "r": 5,
+   "c": 8
+  },
+  {
+   "r": 5,
+   "c": 9
+  },
+  {
+   "r": 6,
+   "c": 5
+  },
+  {
+   "r": 7,
+   "c": 5
+  }
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "text": "Happy to cooperate, the faction sheltered a sick man",
+    "plain": "Ready to do what is asked",
+    "enum": "(7)",
+    "cells": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "num": 4,
+    "text": "The shot contained mature whisky, a terrible loss to the distillery",
+    "plain": "Very sad event, often involving death",
+    "enum": "(7)",
+    "cells": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "text": "Reversing the rule allowed a home for his banknotes",
+    "plain": "Small folding case for money and cards",
+    "enum": "(6)",
+    "cells": [
+     0,
+     2,
+     7,
+     11,
+     13,
+     15
+    ]
+   },
+   {
+    "num": 2,
+    "text": "The fee covered a wild rant, a world of difference from last week's talk",
+    "plain": "Noticeable difference between two things",
+    "enum": "(8)",
+    "cells": [
+     1,
+     3,
+     9,
+     12,
+     14,
+     17,
+     22,
+     23
+    ]
+   }
+  ]
+ },
+ "salt": "69f47035848695ee",
+ "check": [
+  "f596daf1a9c951e1dd54d593357452a8f70a4864c9d42a71414c6333c1568e89",
+  "47e458ba6cab93e8666a5e17edfbc1f8b962c7e0fe4880eb5a81f6f4c1b458bb",
+  "c86ea7a03c98527c5f77d1f5d494dab2ccf4f66741fcdc26c485bb7e2efb9f95",
+  "827de076eee9c2cddcfecc91b4960ea1b94bd1555e1b76e8dc7561928f967041",
+  "43fd12c438208aaa045c6e095e374edb8bda05ddf3e1351550e2871002b410a7",
+  "2362a8e52b6f3ccf2ba370a75d2ada68073674552c91daa9d908cdce3796b71c",
+  "d27edcb2dcec0177de3082971f0b8ca55d7d11652f8225d58482fb27fed52663",
+  "23693455a456502e68449b2a39d1a7b967c3c65c0dd9c2d49419a88356aa0138",
+  "920c876833311e80ad057d434fe07b9e4343f96baf7bea0c0cf0ae29223aa9fc",
+  "1fd276a5e810b5fb47cfe5e26661ee245616343512769a16cba5e22cc2e82a25",
+  "6ebb67ee3e20f41b6758d8755dd333af8c493c48501ade508b2c8bd37d3cd215",
+  "63f5c13c62193721d82ebb11312854e3b9eeb39c8ee8d466a68aedcf71bd77b6",
+  "4bb92dbe28dd099da07f9d7197d572b3f95fdf6bbdd5210fb59f13b2a67d6d0f",
+  "947bb985c44a4a70014d4c1432e7da32d19edea81d7f9d07b396d47717b4c63b",
+  "2994c5b5865193c299ef50c8edb329ba85c23c32e7939cab02508f62c5f907a8",
+  "2a02cb1b6104b778af17f7da056f8c6d1daeb7765f37b2bad60932afed624fbb",
+  "d030a8b4d239b099360ef67513b7cbdd4e5356d51434473af0077c1892ec16dd",
+  "b6b28e6ba166993ac6badcae042349156325b1b551008ef7da95dbea5feda2e7",
+  "d08824255415cdff23e7a0ffa8a37922ec09fe7a17c5ae2ed8f23741e73cd6a7",
+  "d67390c0d6f1f4ee3e001fe62f26f965b49798b3596fda4d12c23aab3db05608",
+  "7bece442f0e6202f253a4717fd5b95ff6d9c80cbe73847844ab72f6c5fe91cf5",
+  "2e1c47ffdd508a33f52b3cdb822d2f303f9524af951e310df0a9ac94a68c6122",
+  "e497d55d0d169b8cf9b83c5585a26e42b7eba72bdb26446ad441b64312a72211",
+  "767f3e6d7aeb346f2f4fa34be46ed66b81ce73eb4eb50a1405c18319af31c9c8"
+ ],
+ "reveal": "1e01619b21ad97a7e59c3f1da6b4dc0295be9f2784ea4efb"
+}
